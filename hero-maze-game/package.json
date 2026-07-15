@@ -1,0 +1,15 @@
+{
+  "name": "hero-maze-game",
+  "version": "1.0.0",
+  "description": "Hero Maze — multiplayer hero shooter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

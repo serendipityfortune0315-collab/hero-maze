@@ -1,0 +1,14 @@
+{
+  "이정우": {
+    "passHash": "d809fd3cff05bac0b61d7bb678ec19ad38dd919ecf972652334df874fb50c38f",
+    "kills": 0
+  },
+  "testuser1": {
+    "passHash": "10609036ddcbe8f173bebcdc6dc116d23f2ca5d630e6643dd95b58ac4eda450c",
+    "kills": 1
+  },
+  "player2": {
+    "passHash": "0a76073345a1ffeab13cb2503b8be6b25c825be6fcba858c0a845d8612b359c6",
+    "kills": 1
+  }
+}
